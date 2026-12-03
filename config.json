@@ -90,5 +90,12 @@
   "news_en": "Welcome to Cheek Pouch Squad!",
   "news_zhs": "欢迎来到颊囊小队!",
   "news_zht": "歡迎來到頰囊小隊!",
-  "supportEmail": ""
+  "supportEmail": "",
+  "seasons": [
+    {
+      "key": "xmas",
+      "start": "2026-12-03T00:00:00+09:00",
+      "end": "2026-12-27T00:00:00+09:00"
+    }
+  ]
 }
