@@ -42,15 +42,15 @@
       "type": "pickup",
       "key": "cannon",
       "title": "ピックアップ: どんぐり大砲",
-      "desc": "そうびカプセルのSR以上で、半分の確率でどんぐり大砲",
+      "desc": "ゴールデンそうびカプセルのSR以上で、半分の確率でどんぐり大砲",
       "start": "2026-12-01T00:00:00+09:00",
       "end": "2026-12-14T23:59:59+09:00",
       "title_en": "Pick Up: Acorn Cannon",
-      "desc_en": "SR+ from Gear Capsules has a 50% chance to be the Acorn Cannon",
+      "desc_en": "SR+ from Golden Gear Capsules has a 50% chance to be the Acorn Cannon",
       "title_zhs": "概率UP：橡果大炮",
-      "desc_zhs": "装备扭蛋抽到SR以上时，有50%几率为橡果大炮",
+      "desc_zhs": "黄金装备扭蛋抽到SR以上时，有50%几率为橡果大炮",
       "title_zht": "機率UP：橡實大砲",
-      "desc_zht": "裝備轉蛋抽到SR以上時，有50%機率為橡實大砲"
+      "desc_zht": "黃金裝備轉蛋抽到SR以上時，有50%機率為橡實大砲"
     },
     {
       "id": "snow_fes",
