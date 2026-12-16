@@ -1,7 +1,7 @@
 # プライバシーポリシーとサポートのページを4言語で作る: python3 tools/pages.py
 import html, os
 D = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
-MAIL = 'hoobukuro.support@gmail.com'
+MAIL = 'contact@pouchsquad.com'
 M = f'<a href="mailto:{MAIL}">{MAIL}</a>'
 NAV = '<nav><a href="#ja">日本語</a><a href="#en">English</a><a href="#zhs">简体中文</a><a href="#zht">繁體中文</a></nav>'
 def page(title, secs, foot=''):
